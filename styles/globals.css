@@ -1,0 +1,98 @@
+
+:root{
+  --bg:#0f0f0f;
+  --card:#141414;
+  --accent:#d4af37;
+  --muted:#9a9a9a;
+  --text:#f2f2f2;
+}
+*{box-sizing:border-box}
+html,body,#__next{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+}
+
+/* Container */
+.container{
+  max-width:720px;
+  margin:0 auto;
+  padding:16px;
+}
+
+/* Header */
+.header{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 0;
+}
+.logo{
+  width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#222,#111);
+  display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700;
+}
+
+/* Cards */
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:12px;
+  margin-bottom:12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  background:var(--accent);
+  color:#111;
+  padding:10px 14px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  border:none;
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--text);
+  border:1px solid rgba(255,255,255,0.06);
+  padding:8px 12px;border-radius:10px;
+}
+
+/* Camera area */
+.video-wrap{
+  border-radius:10px;
+  overflow:hidden;
+  background:#000;
+  height:320px;
+}
+
+/* Responsive */
+@media(min-width:720px){
+  .container{padding:24px}
+  .video-wrap{height:420px}
+}
+
+/* Food list */
+.food-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.food-item{
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+/* mobile-first: single column on small screens */
+@media(max-width:480px){
+  .food-grid{grid-template-columns:1fr}
+}
+
+/* small text */
+.small{font-size:13px;color:var(--muted)}
